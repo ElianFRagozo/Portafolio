@@ -15,6 +15,114 @@ import ExplosiveEffect from './ExplosiveEffect.tsx';
     </div>
 
     <div class="grid md:grid-cols-2 gap-8">
+      <!-- Unabase App -->
+      <div class="group relative bg-slate-800/50 backdrop-blur-sm border border-white/10 rounded-2xl overflow-hidden hover:border-accent-500/50 transition-all duration-500 hover:scale-105 hover:shadow-2xl hover:shadow-accent-500/20">
+        <ExplosiveEffect>
+          <div class="relative h-48 overflow-hidden">
+            <img
+              src="/images/projects/unabase-app.svg"
+              alt="Unabase App"
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-900 to-transparent opacity-60"></div>
+          </div>
+
+          <div class="p-6">
+            <h3 class="text-2xl font-semibold mb-3 group-hover:text-gradient transition-all">
+              Unabase App
+            </h3>
+            <p class="text-gray-400 mb-4 leading-relaxed">
+              App móvil de rendiciones publicada en App Store. Lee boletas y facturas con la API de OpenAI
+              y se integra con la plataforma web de Unabase. Proyecto profesional, código privado.
+            </p>
+
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="px-3 py-1 text-sm bg-accent-500/10 border border-accent-500/20 rounded-full text-accent-400">React Native</span>
+              <span class="px-3 py-1 text-sm bg-accent-500/10 border border-accent-500/20 rounded-full text-accent-400">OpenAI</span>
+              <span class="px-3 py-1 text-sm bg-accent-500/10 border border-accent-500/20 rounded-full text-accent-400">iOS</span>
+            </div>
+
+            <div class="flex gap-4">
+              <RocketEffect effectType="pulse">
+                <a
+                  href="https://apps.apple.com/co/app/unabase/id1530991069"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center gap-2 px-4 py-2 bg-white/5 hover:bg-white/10 border border-white/10 hover:border-accent-500/50 rounded-lg transition-all duration-300"
+                >
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <rect x="7" y="2" width="10" height="20" rx="2" stroke-width="2"/>
+                    <path stroke-linecap="round" stroke-width="2" d="M11 18h2"/>
+                  </svg>
+                  <span class="text-sm">App Store</span>
+                </a>
+              </RocketEffect>
+              <RocketEffect effectType="rocket">
+                <a
+                  href="https://app.unabase.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-primary-500 to-accent-500 rounded-lg transition-all duration-300"
+                >
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+                  </svg>
+                  <span class="text-sm">Web</span>
+                </a>
+              </RocketEffect>
+            </div>
+          </div>
+        </ExplosiveEffect>
+      </div>
+
+      <!-- Unabase Web -->
+      <div class="group relative bg-slate-800/50 backdrop-blur-sm border border-white/10 rounded-2xl overflow-hidden hover:border-accent-500/50 transition-all duration-500 hover:scale-105 hover:shadow-2xl hover:shadow-accent-500/20">
+        <RocketEffect effectType="glow">
+          <div class="relative h-48 overflow-hidden">
+            <img
+              src="/images/projects/unabase-web.png"
+              alt="Unabase Web, módulo Mis Proyectos con datos de demo"
+              class="w-full h-full object-cover object-left-top transition-transform duration-500 group-hover:scale-110"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-900 to-transparent opacity-60"></div>
+          </div>
+
+          <div class="p-6">
+            <h3 class="text-2xl font-semibold mb-3 group-hover:text-gradient transition-all">
+              Unabase Web
+            </h3>
+            <p class="text-gray-400 mb-4 leading-relaxed">
+              Plataforma de gestión de proyectos, compras, gastos y tesorería. Desarrollo de módulos con
+              Nuxt/Vue.js y Node.js, migración de jQuery a Vue.js y dashboards con Chart.js. Imagen con datos de demo.
+            </p>
+
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="px-3 py-1 text-sm bg-accent-500/10 border border-accent-500/20 rounded-full text-accent-400">Nuxt</span>
+              <span class="px-3 py-1 text-sm bg-accent-500/10 border border-accent-500/20 rounded-full text-accent-400">Vue.js</span>
+              <span class="px-3 py-1 text-sm bg-accent-500/10 border border-accent-500/20 rounded-full text-accent-400">Node.js</span>
+              <span class="px-3 py-1 text-sm bg-accent-500/10 border border-accent-500/20 rounded-full text-accent-400">MongoDB</span>
+              <span class="px-3 py-1 text-sm bg-accent-500/10 border border-accent-500/20 rounded-full text-accent-400">Chart.js</span>
+            </div>
+
+            <div class="flex gap-4">
+              <RocketEffect effectType="rocket">
+                <a
+                  href="https://app.unabase.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-primary-500 to-accent-500 rounded-lg transition-all duration-300"
+                >
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+                  </svg>
+                  <span class="text-sm">Web</span>
+                </a>
+              </RocketEffect>
+            </div>
+          </div>
+        </RocketEffect>
+      </div>
+
       <!-- Unabase Backend -->
       <div class="group relative bg-slate-800/50 backdrop-blur-sm border border-white/10 rounded-2xl overflow-hidden hover:border-accent-500/50 transition-all duration-500 hover:scale-105 hover:shadow-2xl hover:shadow-accent-500/20">
         <ExplosiveEffect>
@@ -152,7 +260,7 @@ import ExplosiveEffect from './ExplosiveEffect.tsx';
               Fare Finder
             </h3>
             <p class="text-gray-400 mb-4 leading-relaxed">
-              App móvil de transporte privado desarrollada con Flutter y Firebase. Gestión de viajes, 
+              Proyecto en colaboración. App móvil de transporte privado desarrollada con Flutter y Firebase. Gestión de viajes,
               tarifas dinámicas y sistema de geolocalización en tiempo real.
             </p>
 
@@ -195,13 +303,13 @@ import ExplosiveEffect from './ExplosiveEffect.tsx';
         </RocketEffect>
       </div>
 
-      <!-- Análisis de Datos -->
+      <!-- Proyecto Tecno -->
       <div class="group relative bg-slate-800/50 backdrop-blur-sm border border-white/10 rounded-2xl overflow-hidden hover:border-accent-500/50 transition-all duration-500 hover:scale-105 hover:shadow-2xl hover:shadow-accent-500/20">
         <RocketEffect effectType="pulse">
           <div class="relative h-48 overflow-hidden">
             <img
-              src="/images/projects/analisis-datos.svg"
-              alt="Análisis de Datos"
+              src="/images/projects/proyecto-tecno.svg"
+              alt="Proyecto Tecno"
               class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
             />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-900 to-transparent opacity-60"></div>
@@ -209,24 +317,25 @@ import ExplosiveEffect from './ExplosiveEffect.tsx';
 
           <div class="p-6">
             <h3 class="text-2xl font-semibold mb-3 group-hover:text-gradient transition-all">
-              Análisis de Datos
+              Proyecto Tecno
             </h3>
             <p class="text-gray-400 mb-4 leading-relaxed">
-              Proyectos de análisis de datos con Python, incluyendo visualizaciones, machine learning 
-              y procesamiento de datasets para insights empresariales.
+              Servicios de perfil y autenticación con API REST. Registro de usuarios con validación,
+              sesiones con tokens JWT, rutas protegidas y migraciones con Sequelize sobre PostgreSQL.
             </p>
 
             <div class="flex flex-wrap gap-2 mb-4">
-              <span class="px-3 py-1 text-sm bg-accent-500/10 border border-accent-500/20 rounded-full text-accent-400">Python</span>
-              <span class="px-3 py-1 text-sm bg-accent-500/10 border border-accent-500/20 rounded-full text-accent-400">Pandas</span>
-              <span class="px-3 py-1 text-sm bg-accent-500/10 border border-accent-500/20 rounded-full text-accent-400">Matplotlib</span>
-              <span class="px-3 py-1 text-sm bg-accent-500/10 border border-accent-500/20 rounded-full text-accent-400">Jupyter</span>
+              <span class="px-3 py-1 text-sm bg-accent-500/10 border border-accent-500/20 rounded-full text-accent-400">Node.js</span>
+              <span class="px-3 py-1 text-sm bg-accent-500/10 border border-accent-500/20 rounded-full text-accent-400">Sequelize</span>
+              <span class="px-3 py-1 text-sm bg-accent-500/10 border border-accent-500/20 rounded-full text-accent-400">PostgreSQL</span>
+              <span class="px-3 py-1 text-sm bg-accent-500/10 border border-accent-500/20 rounded-full text-accent-400">JWT</span>
+              <span class="px-3 py-1 text-sm bg-accent-500/10 border border-accent-500/20 rounded-full text-accent-400">Docker</span>
             </div>
 
             <div class="flex gap-4">
               <RocketEffect effectType="pulse">
                 <a
-                  href="https://github.com/ElianFRagozo/Analisis-de-datos"
+                  href="https://github.com/ElianFRagozo/proyecto_tecno"
                   target="_blank"
                   rel="noopener noreferrer"
                   class="flex items-center gap-2 px-4 py-2 bg-white/5 hover:bg-white/10 border border-white/10 hover:border-accent-500/50 rounded-lg transition-all duration-300"
@@ -239,7 +348,7 @@ import ExplosiveEffect from './ExplosiveEffect.tsx';
               </RocketEffect>
               <RocketEffect effectType="rocket">
                 <a
-                  href="https://github.com/ElianFRagozo/Analisis-de-datos#readme"
+                  href="https://github.com/ElianFRagozo/proyecto_tecno#readme"
                   target="_blank"
                   rel="noopener noreferrer"
                   class="flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-primary-500 to-accent-500 rounded-lg transition-all duration-300"
@@ -248,6 +357,127 @@ import ExplosiveEffect from './ExplosiveEffect.tsx';
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
                   </svg>
                   <span class="text-sm">Detalles</span>
+                </a>
+              </RocketEffect>
+            </div>
+          </div>
+        </RocketEffect>
+      </div>
+
+      <!-- API de Franquicias -->
+      <div class="group relative bg-slate-800/50 backdrop-blur-sm border border-white/10 rounded-2xl overflow-hidden hover:border-accent-500/50 transition-all duration-500 hover:scale-105 hover:shadow-2xl hover:shadow-accent-500/20">
+        <RocketEffect effectType="glow">
+          <div class="relative h-48 overflow-hidden">
+            <img
+              src="/images/projects/franquicias-api.svg"
+              alt="API de Franquicias"
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-900 to-transparent opacity-60"></div>
+          </div>
+
+          <div class="p-6">
+            <h3 class="text-2xl font-semibold mb-3 group-hover:text-gradient transition-all">
+              API de Franquicias
+            </h3>
+            <p class="text-gray-400 mb-4 leading-relaxed">
+              API reactiva para gestionar franquicias, sucursales y productos con Clean Architecture,
+              pruebas unitarias, contenedores Docker e infraestructura en AWS con Terraform.
+            </p>
+
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="px-3 py-1 text-sm bg-accent-500/10 border border-accent-500/20 rounded-full text-accent-400">Java</span>
+              <span class="px-3 py-1 text-sm bg-accent-500/10 border border-accent-500/20 rounded-full text-accent-400">Spring WebFlux</span>
+              <span class="px-3 py-1 text-sm bg-accent-500/10 border border-accent-500/20 rounded-full text-accent-400">MongoDB</span>
+              <span class="px-3 py-1 text-sm bg-accent-500/10 border border-accent-500/20 rounded-full text-accent-400">Docker</span>
+              <span class="px-3 py-1 text-sm bg-accent-500/10 border border-accent-500/20 rounded-full text-accent-400">Terraform</span>
+            </div>
+
+            <div class="flex gap-4">
+              <RocketEffect effectType="pulse">
+                <a
+                  href="https://github.com/ElianFRagozo/Pruba-backend"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center gap-2 px-4 py-2 bg-white/5 hover:bg-white/10 border border-white/10 hover:border-accent-500/50 rounded-lg transition-all duration-300"
+                >
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                  </svg>
+                  <span class="text-sm">Código</span>
+                </a>
+              </RocketEffect>
+              <RocketEffect effectType="rocket">
+                <a
+                  href="https://github.com/ElianFRagozo/Pruba-backend#readme"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-primary-500 to-accent-500 rounded-lg transition-all duration-300"
+                >
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+                  </svg>
+                  <span class="text-sm">Detalles</span>
+                </a>
+              </RocketEffect>
+            </div>
+          </div>
+        </RocketEffect>
+      </div>
+
+      <!-- Portafolio -->
+      <div class="group relative bg-slate-800/50 backdrop-blur-sm border border-white/10 rounded-2xl overflow-hidden hover:border-accent-500/50 transition-all duration-500 hover:scale-105 hover:shadow-2xl hover:shadow-accent-500/20">
+        <RocketEffect effectType="sparkle">
+          <div class="relative h-48 overflow-hidden">
+            <img
+              src="/images/projects/portafolio.svg"
+              alt="Portafolio personal"
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-900 to-transparent opacity-60"></div>
+          </div>
+
+          <div class="p-6">
+            <h3 class="text-2xl font-semibold mb-3 group-hover:text-gradient transition-all">
+              Portafolio
+            </h3>
+            <p class="text-gray-400 mb-4 leading-relaxed">
+              Este sitio. Construido con Astro e islas de React, estilos con Tailwind CSS, diseño
+              responsivo, animaciones con Framer Motion y despliegue en Netlify.
+            </p>
+
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="px-3 py-1 text-sm bg-accent-500/10 border border-accent-500/20 rounded-full text-accent-400">Astro</span>
+              <span class="px-3 py-1 text-sm bg-accent-500/10 border border-accent-500/20 rounded-full text-accent-400">React</span>
+              <span class="px-3 py-1 text-sm bg-accent-500/10 border border-accent-500/20 rounded-full text-accent-400">TypeScript</span>
+              <span class="px-3 py-1 text-sm bg-accent-500/10 border border-accent-500/20 rounded-full text-accent-400">Tailwind CSS</span>
+            </div>
+
+            <div class="flex gap-4">
+              <RocketEffect effectType="pulse">
+                <a
+                  href="https://github.com/ElianFRagozo/Portafolio"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center gap-2 px-4 py-2 bg-white/5 hover:bg-white/10 border border-white/10 hover:border-accent-500/50 rounded-lg transition-all duration-300"
+                >
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                  </svg>
+                  <span class="text-sm">Código</span>
+                </a>
+              </RocketEffect>
+              <RocketEffect effectType="rocket">
+                <a
+                  href="https://portafolioeli.netlify.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-primary-500 to-accent-500 rounded-lg transition-all duration-300"
+                >
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+                  </svg>
+                  <span class="text-sm">Ver sitio</span>
                 </a>
               </RocketEffect>
             </div>

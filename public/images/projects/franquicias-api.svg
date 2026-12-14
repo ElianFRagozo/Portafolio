@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400">
+  <defs>
+    <linearGradient id="fr-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#140a24"/>
+      <stop offset="100%" stop-color="#060816"/>
+    </linearGradient>
+    <radialGradient id="fr-glow" cx="0.2" cy="0.3" r="0.6">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fr-glow2" cx="0.8" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fr-text" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#fr-bg)"/>
+  <rect width="800" height="400" fill="url(#fr-glow)"/>
+  <rect width="800" height="400" fill="url(#fr-glow2)"/>
+
+  <!-- Clean Architecture layers -->
+  <g font-family="monospace" font-weight="700" text-anchor="middle">
+    <rect x="450" y="96" width="290" height="58" rx="12" fill="#0e1230" stroke="#fb923c" stroke-width="1.5" stroke-opacity="0.6"/>
+    <text x="595" y="122" font-size="14" fill="#fb923c">infrastructure</text>
+    <text x="595" y="142" font-size="11" fill="#aab4cc" font-weight="500">REST · WebFlux · Mongo adapter</text>
+
+    <rect x="470" y="170" width="250" height="58" rx="12" fill="#0e1230" stroke="#a855f7" stroke-width="1.5" stroke-opacity="0.6"/>
+    <text x="595" y="196" font-size="14" fill="#c4a3ff">application</text>
+    <text x="595" y="216" font-size="11" fill="#aab4cc" font-weight="500">casos de uso · puertos</text>
+
+    <rect x="490" y="244" width="210" height="58" rx="12" fill="#22c55e" fill-opacity="0.1" stroke="#22c55e" stroke-width="1.5" stroke-opacity="0.7"/>
+    <text x="595" y="270" font-size="14" fill="#4ade80">domain</text>
+    <text x="595" y="290" font-size="11" fill="#aab4cc" font-weight="500">Franquicia · Sucursal · Producto</text>
+  </g>
+  <g stroke="#aab4cc" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="3 4">
+    <line x1="595" y1="154" x2="595" y2="170"/>
+    <line x1="595" y1="228" x2="595" y2="244"/>
+  </g>
+
+  <!-- Title -->
+  <text x="60" y="190" font-family="system-ui, sans-serif" font-size="44" font-weight="900" fill="url(#fr-text)" letter-spacing="-1">Franquicias</text>
+  <text x="60" y="218" font-family="system-ui, sans-serif" font-size="17" font-weight="500" fill="#aab4cc">API reactiva con</text>
+  <text x="60" y="240" font-family="system-ui, sans-serif" font-size="17" font-weight="500" fill="#aab4cc">Clean Architecture</text>
+
+  <!-- Tech badges -->
+  <g font-family="monospace" font-size="13" font-weight="700">
+    <rect x="60" y="262" width="58" height="30" rx="15" fill="#fb923c" fill-opacity="0.12" stroke="#fb923c" stroke-opacity="0.45"/>
+    <text x="89" y="281" fill="#fb923c" text-anchor="middle">Java</text>
+    <rect x="126" y="262" width="82" height="30" rx="15" fill="#a855f7" fill-opacity="0.15" stroke="#a855f7" stroke-opacity="0.5"/>
+    <text x="167" y="281" fill="#c4a3ff" text-anchor="middle">WebFlux</text>
+    <rect x="216" y="262" width="82" height="30" rx="15" fill="#22c55e" fill-opacity="0.12" stroke="#22c55e" stroke-opacity="0.45"/>
+    <text x="257" y="281" fill="#4ade80" text-anchor="middle">MongoDB</text>
+  </g>
+
+  <!-- Top-left tag -->
+  <g transform="translate(60, 104)">
+    <rect x="0" y="0" width="76" height="26" rx="13" fill="#fb923c" fill-opacity="0.12" stroke="#fb923c" stroke-opacity="0.5"/>
+    <circle cx="14" cy="13" r="3" fill="#fb923c"/>
+    <text x="24" y="18" font-family="monospace" font-size="11" font-weight="700" fill="#fb923c">BACKEND</text>
+  </g>
+</svg>
